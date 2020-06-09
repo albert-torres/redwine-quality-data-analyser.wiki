@@ -1,7 +1,9 @@
 # Red wine quality data analyser
 
 ## Description
-Data analysis of a red-wine-quality dataset. (Kaggle - red-wine-quality-cortez-et-al-2009)
+Data analysis of a red-wine-quality dataset. 
+
+* https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009/download (Kaggle - red-wine-quality-cortez-et-al-2009)
 
 Developed in R.
 
